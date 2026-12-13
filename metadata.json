@@ -1,0 +1,6 @@
+{
+  "name": "MORENU · Raíces Hebreas",
+  "description": "Plataforma educativa interactiva sobre estudio hebreo, historia bíblica, el Santuario, los 613 mandamientos y las 54 parashot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
